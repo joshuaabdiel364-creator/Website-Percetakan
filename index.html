@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrintHub - Cetak Online Cepat & Berkualitas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Print<span>Hub</span>.</a>
+            
+            <div class="nav-links">
+                <a href="#products">Produk</a>
+                <a href="#calculator">Hitung Harga</a>
+                <a href="#process">Cara Kerja</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="desktop-btns">
+                    <a href="#" class="btn-secondary">Login</a>
+                    <a href="#" class="btn-primary">Order Sekarang</a>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-nav-overlay"></div>
+    <div class="mobile-menu">
+        <div class="mobile-header">
+            <a href="#" class="logo">Print<span>Hub</span>.</a>
+            <div class="close-btn"><i class="fas fa-times"></i></div>
+        </div>
+        <div class="mobile-links">
+            <a href="#products">Produk</a>
+            <a href="#calculator">Hitung Harga</a>
+            <a href="#process">Cara Kerja</a>
+            <a href="#faq">FAQ</a>
+        </div>
+        <div class="mobile-btns">
+            <a href="#" class="btn-secondary btn-block">Masuk</a>
+            <a href="#" class="btn-primary btn-block">Daftar Sekarang</a>
+        </div>
+    </div>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge">🚀 Cetak Sehari Jadi</div>
+                <h1>Wujudkan Ide Anda dalam <span class="text-gradient">Cetak Berkualitas.</span></h1>
+                <p>Solusi percetakan digital #1 untuk bisnis Anda. Upload desain dari rumah, kami cetak dengan mesin offset terbaru dan kirim hari ini juga.</p>
+                <div class="hero-buttons">
+                    <a href="#calculator" class="btn-primary btn-lg"><i class="fas fa-calculator"></i> Simulasi Harga</a>
+                    <a href="#process" class="btn-outline btn-lg"><i class="fas fa-play"></i> Cara Kerja</a>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <strong>10k+</strong>
+                        <span>Order Selesai</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>24 Jam</strong>
+                        <span>Layanan Kilat</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="card-float card-1" data-speed="20">
+                    <i class="fas fa-check-circle"></i>
+                    <span>High Quality</span>
+                </div>
+                <div class="card-float card-2" data-speed="-20">
+                    <i class="fas fa-truck"></i>
+                    <span>Fast Delivery</span>
+                </div>
+                <div class="image-bg"></div>
+                <img src="https://placehold.co/800x600/1e293b/ffffff?text=PrintHub+Machine+Hero" alt="Hero Placeholder" class="main-img" data-speed="10">
+            </div>
+        </div>
+    </header>
+
+    <section id="products" class="products section">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Pilihan Produk Populer</h2>
+                <p>Kualitas cetak terbaik untuk menunjang branding bisnis Anda.</p>
+            </div>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="badge-discount">Best Seller</div>
+                    <div class="product-img">
+                        <img src="https://placehold.co/600x400/e2e8f0/0f172a?text=Kartu+Nama" alt="Placeholder Kartu Nama">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kartu Nama Premium</h3>
+                        <p>Art Carton 260gr, Laminasi Doff/Glossy elegan.</p>
+                        <div class="price">Mulai <span>Rp 25.000</span>/box</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://placehold.co/600x400/e2e8f0/0f172a?text=Brosur+A5" alt="Placeholder Brosur">
+                    </div>
+                    <div class="product-info">
+                        <h3>Brosur & Flyer</h3>
+                        <p>Ukuran A5/A4, Full Color HD Print tajam.</p>
+                        <div class="price">Mulai <span>Rp 150.000</span>/rim</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://placehold.co/600x400/e2e8f0/0f172a?text=Packaging+Box" alt="Placeholder Packaging">
+                    </div>
+                    <div class="product-info">
+                        <h3>Packaging Box</h3>
+                        <p>Custom size, bahan Corrugated kuat & rapi.</p>
+                        <div class="price">Mulai <span>Rp 2.000</span>/pcs</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://placehold.co/600x400/e2e8f0/0f172a?text=X-Banner" alt="Placeholder Banner">
+                    </div>
+                    <div class="product-info">
+                        <h3>X-Banner / Spanduk</h3>
+                        <p>Bahan Flexi Frontlite Outdoor, tahan hujan.</p>
+                        <div class="price">Mulai <span>Rp 65.000</span>/pcs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="calculator section bg-light">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Simulasi Biaya Cetak</h2>
+                <p>Dapatkan estimasi harga instan sebelum memesan.</p>
+            </div>
+            
+            <div class="calc-container">
+                <div class="calc-content">
+                    <form id="price-form">
+                        <div class="form-group">
+                            <label>Pilih Produk</label>
+                            <div class="product-select-grid">
+                                <label class="product-option">
+                                    <input type="radio" name="product" value="25000" checked>
+                                    <span class="p-card">
+                                        <i class="fas fa-id-card"></i>
+                                        <span>Kartu Nama</span>
+                                        <small>Rp 25k/box</small>
+                                    </span>
+                                </label>
+                                <label class="product-option">
+                                    <input type="radio" name="product" value="150000">
+                                    <span class="p-card">
+                                        <i class="fas fa-book-open"></i>
+                                        <span>Brosur A5</span>
+                                        <small>Rp 150k/rim</small>
+                                    </span>
+                                </label>
+                                <label class="product-option">
+                                    <input type="radio" name="product" value="65000">
+                                    <span class="p-card">
+                                        <i class="fas fa-flag"></i>
+                                        <span>X-Banner</span>
+                                        <small>Rp 65k/pcs</small>
+                                    </span>
+                                </label>
+                                <label class="product-option">
+                                    <input type="radio" name="product" value="2000">
+                                    <span class="p-card">
+                                        <i class="fas fa-box"></i>
+                                        <span>Packaging</span>
+                                        <small>Rp 2k/pcs</small>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Jumlah (Qty)</label>
+                            <div class="qty-control">
+                                <button type="button" id="qty-minus">-</button>
+                                <input type="number" id="qty-input" value="1" min="1">
+                                <button type="button" id="qty-plus">+</button>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Pilih Layanan</label>
+                            <div class="service-group">
+                                <label class="service-card active">
+                                    <input type="radio" name="service" value="1" checked>
+                                    <i class="fas fa-truck-moving"></i>
+                                    <div class="service-info">
+                                        <span>Reguler (3 Hari)</span>
+                                        <small>Harga normal</small>
+                                    </div>
+                                </label>
+                                <label class="service-card">
+                                    <input type="radio" name="service" value="1.5">
+                                    <i class="fas fa-bolt"></i>
+                                    <div class="service-info">
+                                        <span>Kilat (1 Hari)</span>
+                                        <small>+50% biaya</small>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="calc-result">
+                    <div class="result-card">
+                        <span>Total Estimasi</span>
+                        <h3 id="total-price">Rp 25.000</h3>
+                        <p class="note">*Belum termasuk ongkir & PPN</p>
+                        <button class="btn-primary btn-block">Lanjut Pembayaran <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process section">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Cara Kerja Mudah</h2>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                    <h3>1. Upload</h3>
+                </div>
+                <div class="arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>2. Produksi</h3>
+                </div>
+                <div class="arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>3. Terima</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq section bg-light">
+        <div class="container faq-container">
+            <div class="section-header center">
+                <h2>Pertanyaan Umum</h2>
+                <p>Hal yang sering ditanyakan pelanggan kami.</p>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Berapa lama proses cetak kartu nama?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-body">
+                        <p>Untuk layanan reguler memakan waktu 2-3 hari kerja. Layanan kilat (One Day Service) bisa selesai dalam 24 jam.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Format file apa yang diterima?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-body">
+                        <p>Kami menyarankan format PDF, AI, atau CDR. JPG/PNG minimal resolusi 300dpi.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Apakah ada garansi?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-body">
+                        <p>Ya, kami memberikan garansi cetak ulang gratis jika kesalahan dari pihak kami.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">Print<span>Hub</span>.</a>
+                <p>Mitra percetakan digital terpercaya.</p>
+                <div class="socials">
+                    <a href="#" class="social-link ig"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link wa"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Menu</h4>
+                <a href="#">Produk</a>
+                <a href="#">Harga</a>
+                <a href="#">Syarat & Ketentuan</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Hubungi Kami</h4>
+                <p><i class="fas fa-phone"></i> 0812-3456-7890</p>
+                <p><i class="fas fa-envelope"></i> help@printhub.id</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 PrintHub Indonesia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
